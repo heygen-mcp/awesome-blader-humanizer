@@ -36,6 +36,7 @@ A curated list of links around the blader humanizer skill for Claude Code and Op
 - [#content creation on Shyft](https://shyft.ai/skills?tag=content%20creation) - Skills for producing content.
 - [#text optimization on Shyft](https://shyft.ai/skills?tag=text%20optimization) - Rewriting and tightening tools.
 - [#human-like text on Shyft](https://shyft.ai/skills?tag=human-like%20text) - The closest neighbours to humanizer.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Alternatives
 
